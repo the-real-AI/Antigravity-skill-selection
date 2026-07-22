@@ -1,0 +1,21 @@
+{
+  "name": "antigravity-skill-selection",
+  "version": "1.0.0",
+  "description": "An agent skill to search, download, and adapt Claude Code skills for the Google Antigravity system.",
+  "main": "scripts/convert.js",
+  "scripts": {
+    "convert": "node scripts/convert.js"
+  },
+  "keywords": [
+    "antigravity",
+    "skills",
+    "claude-code",
+    "agentic-skills",
+    "converter"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
